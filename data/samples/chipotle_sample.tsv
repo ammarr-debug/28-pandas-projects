@@ -1,0 +1,21 @@
+order_id	quantity	item_name	choice_description	item_price
+1	1	Chips and Fresh Tomato Salsa	[Fresh Tomato Salsa, [3]	$2.39
+1	1	Izze	[Clementine]	$3.39
+1	1	Nantucket Nectar	[Apple]	$3.39
+2	2	Chicken Bowl	[Fresh Tomato Salsa, [Rice, Cheese]]	$8.49
+2	1	Chips and Guacamole	[Guacamole]	$4.45
+3	1	Steak Burrito	[Tomatillo Red Chili Salsa, [Rice, Cheese]]	$9.25
+3	2	Canned Soda	[Coca Cola]	$1.09
+4	1	Veggie Salad Bowl	[Fresh Tomato Salsa, [Fajita Vegetables]]	$8.75
+4	2	Canned Soda	[Sprite]	$1.09
+5	1	Chicken Burrito	[Roasted Chili Corn Salsa, [Rice]]	$8.75
+5	1	Chicken Bowl	[Fresh Tomato Salsa, [Rice]]	$8.49
+6	3	Canned Soda	[Diet Coke]	$1.09
+7	1	Steak Salad Bowl	[Fresh Tomato Salsa]	$11.89
+7	1	Chips	[Plain]	$1.99
+8	1	Veggie Salad Bowl	[Roasted Chili Corn Salsa]	$8.75
+9	1	Carnitas Bowl	[Tomatillo Green Chili Salsa, [Rice]]	$9.25
+10	1	Chicken Bowl	[Tomatillo Red Chili Salsa, [Rice]]	$8.49
+10	2	Canned Soda	[Coca Cola]	$1.09
+11	1	Barbacoa Burrito	[Fresh Tomato Salsa]	$9.25
+12	1	Chips and Guacamole	[Guacamole]	$4.45

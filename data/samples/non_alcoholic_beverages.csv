@@ -1,0 +1,18 @@
+continent,country,water_liters,juice_liters,tea_liters
+Africa,Kenya,48,22,18
+Africa,Egypt,55,30,12
+Africa,Ghana,42,26,20
+Asia,Japan,60,18,35
+Asia,India,52,40,28
+Asia,Thailand,45,32,24
+Europe,France,50,24,31
+Europe,Germany,58,20,25
+Europe,Spain,46,29,27
+North America,Canada,62,34,22
+North America,Mexico,49,38,19
+North America,USA,57,36,26
+South America,Brazil,54,42,21
+South America,Chile,51,33,23
+South America,Peru,47,39,17
+Oceania,Australia,59,28,24
+Oceania,New Zealand,56,31,29
